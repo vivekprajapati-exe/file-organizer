@@ -1,0 +1,21 @@
+# File Organizer - Requirements
+# 
+# This project uses only Python's standard library!
+# No external packages need to be installed via pip.
+#
+# Python version: 3.8 or higher
+#
+# Standard library modules used:
+# - tkinter (for GUI - included with most Python installations)
+# - http.server (for web interface)
+# - threading (for background operations)
+# - queue (for thread communication)
+# - pathlib, os, shutil (for file operations)
+# - json (for configuration)
+# - datetime (for timestamps)
+# - tempfile (for safe operations)
+#
+# To run this project:
+# 1. Make sure you have Python 3.8+ installed
+# 2. For GUI version: Ensure tkinter is available (python -m tkinter)
+# 3. Run: python app.py (GUI) or python app_cli.py (CLI) or python app_web.py (Web)
